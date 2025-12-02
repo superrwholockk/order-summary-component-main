@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+    box-sizing: border-box;
+    font-family: 'Red Hat Display', sans-serif;
+}
+
+body {
+    background-color: hsl(225, 100%, 94%);
+    height: 100vh;
+}
+
+.background-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.card-wrapper {
+    max-width: 450px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border-radius: 20px;
+
+}
+
+.card-banner {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.content-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.content-wrapper p {
+    text-align: center;
+}
+
+h1 {
+    font-weight: 900;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 500;
+    color: hsl(224, 23%, 55%);
+}
+
+
+.price-section {
+    width: 100%;
+    display: flex;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 15px;
+    padding: 25px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.annual-plan-and-icon-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.annual-plan-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+h4 {
+    font-weight: 800;
+}
+
+.change-link {
+    font-weight: 800;
+    color: hsl(245, 75%, 52%);
+}
+
+.change-link:hover {
+    color: rebeccapurple;
+}
+
+.payment-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: hsl(245, 75%, 52%);
+    color: hsl(225, 100%, 98%);
+    font-weight: 800;
+}
+
+.payment-btn:hover {
+    background-color: hsl(224, 23%, 55%);
+    color: hsl(225, 100%, 98%);
+    cursor: pointer;
+}
+
+.cancel-order-link {
+    color: hsl(224, 23%, 55%);
+    font-weight: 800;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.cancel-order-link:hover {
+    color: hsl(245, 75%, 52%);
+}
